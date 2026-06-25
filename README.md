@@ -65,7 +65,7 @@ Our agency delivers elite engineering and local/global SEO architectures:
 
 ## 📬 Connect with Me
 
-*   **Email:** [bhavin@rajputbhavin.engineer](mailto:bhavin@rajputbhavin.engineer)
+*   **Email:** [bhavin@rajputbhavin.engineer](mailto:hello@rajputbhavin.engineer)
 *   **Website:** [rajputbhavin.engineer](https://rajputbhavin.engineer)
 *   **LinkedIn:** [Rajput Bhavin](https://www.linkedin.com/in/rajput-bhavin-9512a028a)
 
